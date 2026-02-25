@@ -3,8 +3,8 @@
 
 ### 🚀 About Me
 - 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- ⚡ Fun fact: ...
+- 🌱 I’m continuosly learning data, cloud technologies and Business Analytics 
+- ⚡ Fun fact : 
 
 ### 🛠 Tech Stack
 ![SQL](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
@@ -15,5 +15,5 @@
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=saisrav27&show_icons=true&theme=radical)
 
 ### 📫 How to reach me:
-- **LinkedIn**: [link]
+- **LinkedIn**: www.linkedin.com/in/sai-sravani
 - **Portfolio**: [link]
